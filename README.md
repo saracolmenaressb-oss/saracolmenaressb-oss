@@ -39,11 +39,11 @@ API REST, bases de datos, lógica de programación, desarrollo web, versionamien
 
 ### Tecnico en desarrollo de software
 Campuslands , Zona Franca, Santander
-2026
+**2026**
 
 ### Colegio de la Presentación Santa Teresa
 Colegio de la Presentación Santa Teresa
-2025 
+**2025**
 
 -----
 
