@@ -11,11 +11,15 @@
   </tr>
 </table>
 
-## Sobre mi:
+<h2>
+  <font color="#CCC3EB">Sobre mí</font>
+</h2>
 
 Técnico laboral en desarrollo de software, con conocimientos en desarrollo web de backend y fronted. Manejo de tecnologías como css, HTML, Python, JavaScript, java y spring boot, base de datos relacionales (SQL y MySQL). Además el desarrollo de api rest y programación orientada a objetos. Experiencia académica en el desarrollo de proyectos con implantaciones de funcionalidades, desarrollo de aplicaciones web y organización de proyectos mediante git y GitHub. Se destaca por su disposición para aprender, trabajo en equipo . Posee habilidades comunicativas, resolución de conflictos y manejo eficaz del tiempo.
 
-## Tecnologias:
+<h2>
+  <font color="#CCC3EB">Tecnologías</font>
+</h2>
 
 <table>
   <tr>
@@ -76,10 +80,15 @@ Técnico laboral en desarrollo de software, con conocimientos en desarrollo web 
   </tr>
 </table>
 
-## Habilidades técnicas
+<h2>
+  <font color="#CCC3EB">Habilidades técnicas</font>
+</h2>
+
 API REST, bases de datos, lógica de programación, desarrollo web, versionamiento.
 
-## Habilidades blandas
+<h2>
+  <font color="#CCC3EB">Habilidades blandas</font>
+</h2>
 
 * Comunicacion asertiva
 * Trabajo en equipo
@@ -88,7 +97,9 @@ API REST, bases de datos, lógica de programación, desarrollo web, versionamien
 * Manejo eficaz del tiempo
 * Resolucion de conflictos
   
-## Educacion
+<h2>
+  <font color="#CCC3EB">Educación</font>
+</h2>
 
 ### Tecnico en desarrollo de software
 Campuslands , Zona Franca, Santander
@@ -100,7 +111,9 @@ Colegio de la Presentación Santa Teresa
 
 **2025**
 
-## Proyectos destacados
+<h2>
+  <font color="#CCC3EB">Proyectos destacados</font>
+</h2>
 
 ### CoWorkHub:
 
