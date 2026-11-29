@@ -11,6 +11,7 @@
   </tr>
 </table>
 -------
+
 ## Sobre mi:
 
 Técnico laboral en desarrollo de software, con conocimientos en desarrollo web de backend y fronted. Manejo de tecnologías como css, HTML, Python, JavaScript, java y spring boot, base de datos relacionales (SQL y MySQL). Además el desarrollo de api rest y programación orientada a objetos. Experiencia académica en el desarrollo de proyectos con implantaciones de funcionalidades, desarrollo de aplicaciones web y organización de proyectos mediante git y GitHub. Se destaca por su disposición para aprender, trabajo en equipo . Posee habilidades comunicativas, resolución de conflictos y manejo eficaz del tiempo.
