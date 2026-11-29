@@ -1,5 +1,16 @@
 # Sara Lucia Colmenares Bonilla
 -----
+<table>
+  <tr>
+    <td valign="middle">
+      <h2>Junior Software Developer</h2>
+      <p>Desarrolladora de software en formación, con conocimientos en desarrollo web frontend y backend. Interesada en construir soluciones tecnológicas funcionales mediante buenas prácticas de programación.</p>
+      <p>📍 Colombia</p>
+      <p>💻 Desarrollo Web | Backend | Bases de datos</p>
+    </td>
+  </tr>
+</table>
+-------
 ## Sobre mi:
 
 Técnico laboral en desarrollo de software, con conocimientos en desarrollo web de backend y fronted. Manejo de tecnologías como css, HTML, Python, JavaScript, java y spring boot, base de datos relacionales (SQL y MySQL). Además el desarrollo de api rest y programación orientada a objetos. Experiencia académica en el desarrollo de proyectos con implantaciones de funcionalidades, desarrollo de aplicaciones web y organización de proyectos mediante git y GitHub. Se destaca por su disposición para aprender, trabajo en equipo . Posee habilidades comunicativas, resolución de conflictos y manejo eficaz del tiempo.
@@ -8,17 +19,64 @@ Técnico laboral en desarrollo de software, con conocimientos en desarrollo web 
 
 ## Tecnologias:
 
-* Python
-* JavaScript
-* HTML5
-* CSS
-* Git
-* GitHub
-* SQL
-* MySQL
-* Java
-* Javascript
-* Spring Boot
+<table>
+  <tr>
+    <td bgcolor="#CCC3EB" align="center">
+      <strong>Lenguajes de programación</strong>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/Java-4E3B53?style=flat-square" />
+      <img src="https://img.shields.io/badge/Python-4E3B53?style=flat-square" />
+      <img src="https://img.shields.io/badge/JavaScript-4E3B53?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td bgcolor="#4E3B53" align="center">
+      <strong><font color="#FFF2BB">Desarrollo web</font></strong>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/HTML5-CCC3EB?style=flat-square&labelColor=4E3B53" />
+      <img src="https://img.shields.io/badge/CSS3-CCC3EB?style=flat-square&labelColor=4E3B53" />
+    </td>
+  </tr>
+  <tr>
+    <td bgcolor="#FFF2BB" align="center">
+      <strong>Backend y frameworks</strong>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/Spring_Boot-CB5D35?style=flat-square" />
+      <img src="https://img.shields.io/badge/API_REST-CB5D35?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td bgcolor="#CB5D35" align="center">
+      <strong><font color="#FFF2BB">Bases de datos</font></strong>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/SQL-FFF2BB?style=flat-square&labelColor=4E3B53" />
+      <img src="https://img.shields.io/badge/MySQL-FFF2BB?style=flat-square&labelColor=4E3B53" />
+    </td>
+  </tr>
+  <tr>
+    <td bgcolor="#CCC3EB" align="center">
+      <strong>Herramientas</strong>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/Git-4E3B53?style=flat-square" />
+      <img src="https://img.shields.io/badge/GitHub-4E3B53?style=flat-square" />
+    </td>
+  </tr>
+</table>
 
 ------
 
@@ -27,6 +85,7 @@ API REST, bases de datos, lógica de programación, desarrollo web, versionamien
 
 --------
 ## Habilidades blandas
+
 * Comunicacion asertiva
 * Trabajo en equipo
 * Adaptabilidad
