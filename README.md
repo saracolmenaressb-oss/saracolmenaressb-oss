@@ -81,17 +81,7 @@ Técnico laboral en desarrollo de software, con conocimientos en desarrollo web 
 </table>
 
 <h2>
-  <font color="#4E3B53">Habilidades técnicas</font>
-</h2>
-
-* API REST
-* Bases de datos
-* Lógica de programación
-* Desarrollo web
-* Versionamiento.
-
-<h2>
-  <font color="#4E3B53">Habilidades blandas</font>
+  <font color="#4E3B53">Aptitudes</font>
 </h2>
 
 * Comunicacion asertiva
@@ -133,8 +123,19 @@ Tecnologías: HTML, CSS, JavaScript (localStorage).
 Interfaz web visual para una tienda de ropa orientada a presentar el catálogo y la identidad de la marca con una estructura limpia y cuidada.
 
 Tecnologías: HTML, CSS.
-***
 
+<h2>
+  <font color="#4E3B53">Contacto</font>
+</h2>
+
+### Telefono
+3142641585
+### Gmail
+saracolmenaressb@gmial.com
+### Hoja de vida normal 
+https://canva.link/yowexs61gxzn7z9
+### Hoja de vida ATS
+https://canva.link/1qnett0hhmor8fo
 <!--
 **saracolmenaressb-oss/saracolmenaressb-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
