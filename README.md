@@ -122,7 +122,7 @@ Colegio de la Presentación Santa Teresa
   </tr>
   <tr>
     <td width="38%" valign="middle">
-      <img src="./assets/hotel-rincon.png" alt="Captura de pantalla de Hotel Rincon del Carmen" width="100%" />
+      <img src="./assets/hotel rincon del carmen.png" alt="Captura de pantalla de Hotel Rincon del Carmen" width="100%" />
     </td>
     <td width="62%" valign="middle">
       <h3><font color="#CB5D35">Hotel Rincon del Carmen</font></h3>
@@ -134,7 +134,7 @@ Colegio de la Presentación Santa Teresa
   </tr>
   <tr>
     <td width="38%" valign="middle">
-      <img src="./assets/campus-shop.png" alt="Captura de pantalla de Campus Shop" width="100%" />
+      <img src="./assets/campus shop.png" alt="Captura de pantalla de Campus Shop" width="100%" />
     </td>
     <td width="62%" valign="middle">
       <h3><font color="#CB5D35">Campus Shop</font></h3>
