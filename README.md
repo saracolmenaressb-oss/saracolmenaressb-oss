@@ -105,24 +105,46 @@ Colegio de la Presentación Santa Teresa
 
 **2025**
 
-<h2>
-  <font color="#4E3B53">Proyectos destacados</font>
-</h2>
+<h2><font color="#CB5D35">Proyectos destacados</font></h2>
 
-### CoWorkHub:
-Sistema integral de gestión de espacios de coworking (full-stack) diseñado para administrar reservas de salas, pagos y prevención de cruces de horarios. Implementa control de acceso por roles con Spring Security: los miembros pueden reservar salas; los recepcionistas tienen permiso exclusivo para crear cuentas de miembros; y el administrador cuenta con acceso total para consultar reservas y miembros, registrar nuevos miembros y eliminar reservas.
-
-**Tecnologías:** Java, Spring Boot, Spring Security, MySQL, HTML, CSS.
-
-### Hotel Rincon del Carmen
-Aplicación web frontend de reservas hoteleras enfocada en la experiencia de usuario y validación de disponibilidad. Permite crear cuentas de usuario, reservar habitaciones evitando cruces horarios, simular pagos y administrar reservas con un rol de administrador con permisos completos, persistiendo la información en el navegador mediante localStorage.
-
-**Tecnologías:** HTML, CSS, JavaScript (localStorage).
-
-### Campus Shop
-Interfaz web visual para una tienda de ropa orientada a presentar el catálogo y la identidad de la marca con una estructura limpia y cuidada.
-
-**Tecnologías:** HTML, CSS.
+<table>
+  <tr>
+    <td width="38%" valign="middle">
+      <img src="./assets/coworkhub.png" alt="Captura de pantalla de CoWorkHub" width="100%" />
+    </td>
+    <td width="62%" valign="middle">
+      <h3><font color="#CB5D35">CoWorkHub</font></h3>
+      <p>
+        Sistema integral de gestión de espacios de coworking (full-stack) diseñado para administrar reservas de salas, pagos y prevención de cruces de horarios. Implementa control de acceso por roles con Spring Security: los miembros pueden reservar salas; los recepcionistas tienen permiso exclusivo para crear cuentas de miembros; y el administrador cuenta con acceso total para consultar reservas y miembros, registrar nuevos miembros y eliminar reservas.
+      </p>
+      <p><strong>Tecnologías:</strong> Java, Spring Boot, Spring Security, MySQL, HTML, CSS.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="38%" valign="middle">
+      <img src="./assets/hotel-rincon.png" alt="Captura de pantalla de Hotel Rincon del Carmen" width="100%" />
+    </td>
+    <td width="62%" valign="middle">
+      <h3><font color="#CB5D35">Hotel Rincon del Carmen</font></h3>
+      <p>
+        Aplicación web frontend de reservas hoteleras enfocada en la experiencia de usuario y validación de disponibilidad. Permite crear cuentas de usuario, reservar habitaciones evitando cruces horarios, simular pagos y administrar reservas con un rol de administrador con permisos completos, persistiendo la información en el navegador mediante localStorage.
+      </p>
+      <p><strong>Tecnologías:</strong> HTML, CSS, JavaScript (localStorage).</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="38%" valign="middle">
+      <img src="./assets/campus-shop.png" alt="Captura de pantalla de Campus Shop" width="100%" />
+    </td>
+    <td width="62%" valign="middle">
+      <h3><font color="#CB5D35">Campus Shop</font></h3>
+      <p>
+        Interfaz web visual para una tienda de ropa orientada a presentar el catálogo y la identidad de la marca con una estructura limpia y cuidada.
+      </p>
+      <p><strong>Tecnologías:</strong> HTML, CSS.</p>
+    </td>
+  </tr>
+</table>
 
 <h2>
   <font color="#4E3B53">Contacto</font>
