@@ -12,7 +12,7 @@
 </table>
 
 <h2>
-  <font color="#FFF2BB">Sobre mí</font>
+  <font color="#4E3B53">Sobre mí</font>
 </h2>
 
 Técnico laboral en desarrollo de software, con conocimientos en desarrollo web de backend y fronted. Manejo de tecnologías como css, HTML, Python, JavaScript, java y spring boot, base de datos relacionales (SQL y MySQL). Además el desarrollo de api rest y programación orientada a objetos. Experiencia académica en el desarrollo de proyectos con implantaciones de funcionalidades, desarrollo de aplicaciones web y organización de proyectos mediante git y GitHub. Se destaca por su disposición para aprender, trabajo en equipo . Posee habilidades comunicativas, resolución de conflictos y manejo eficaz del tiempo.
@@ -81,13 +81,17 @@ Técnico laboral en desarrollo de software, con conocimientos en desarrollo web 
 </table>
 
 <h2>
-  <font color="#CCC3EB">Habilidades técnicas</font>
+  <font color="#4E3B53">Habilidades técnicas</font>
 </h2>
 
-API REST, bases de datos, lógica de programación, desarrollo web, versionamiento.
+* API REST
+* Bases de datos
+* Lógica de programación
+* Desarrollo web
+* Versionamiento.
 
 <h2>
-  <font color="#FFF2BB">Habilidades blandas</font>
+  <font color="#4E3B53">Habilidades blandas</font>
 </h2>
 
 * Comunicacion asertiva
@@ -98,7 +102,7 @@ API REST, bases de datos, lógica de programación, desarrollo web, versionamien
 * Resolucion de conflictos
   
 <h2>
-  <font color="#FFF2BB">Educación</font>
+  <font color="#4E3B53">Educación</font>
 </h2>
 
 ### Tecnico en desarrollo de software
@@ -112,7 +116,7 @@ Colegio de la Presentación Santa Teresa
 **2025**
 
 <h2>
-  <font color="#FFF2BB">Proyectos destacados</font>
+  <font color="#4E3B53">Proyectos destacados</font>
 </h2>
 
 ### CoWorkHub:
