@@ -112,17 +112,17 @@ Colegio de la Presentación Santa Teresa
 ### CoWorkHub:
 Sistema integral de gestión de espacios de coworking (full-stack) diseñado para administrar reservas de salas, pagos y prevención de cruces de horarios. Implementa control de acceso por roles con Spring Security: los miembros pueden reservar salas; los recepcionistas tienen permiso exclusivo para crear cuentas de miembros; y el administrador cuenta con acceso total para consultar reservas y miembros, registrar nuevos miembros y eliminar reservas.
 
-Tecnologías: Java, Spring Boot, Spring Security, MySQL, HTML, CSS.
+**Tecnologías:** Java, Spring Boot, Spring Security, MySQL, HTML, CSS.
 
 ### Hotel Rincon del Carmen
 Aplicación web frontend de reservas hoteleras enfocada en la experiencia de usuario y validación de disponibilidad. Permite crear cuentas de usuario, reservar habitaciones evitando cruces horarios, simular pagos y administrar reservas con un rol de administrador con permisos completos, persistiendo la información en el navegador mediante localStorage.
 
-Tecnologías: HTML, CSS, JavaScript (localStorage).
+**Tecnologías:** HTML, CSS, JavaScript (localStorage).
 
 ### Campus Shop
 Interfaz web visual para una tienda de ropa orientada a presentar el catálogo y la identidad de la marca con una estructura limpia y cuidada.
 
-Tecnologías: HTML, CSS.
+**Tecnologías:** HTML, CSS.
 
 <h2>
   <font color="#4E3B53">Contacto</font>
