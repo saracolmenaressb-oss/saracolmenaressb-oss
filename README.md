@@ -4,7 +4,7 @@
   <tr>
     <td valign="middle">
       <h2>Junior Software Developer</h2>
-      <p>Desarrolladora de software en formación, con conocimientos en desarrollo web frontend y backend. Interesada en construir soluciones tecnológicas funcionales mediante buenas prácticas de programación.</p>
+      <p>Desarrolladora de software, con conocimientos en desarrollo web frontend y backend. Interesada en construir soluciones tecnológicas funcionales mediante buenas prácticas de programación.</p>
       <p>📍 Colombia</p>
       <p>💻 Desarrollo Web | Backend | Bases de datos</p>
     </td>
