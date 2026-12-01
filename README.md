@@ -32,6 +32,7 @@ Técnico laboral en desarrollo de software, con conocimientos en desarrollo web 
       <img src="https://img.shields.io/badge/Java-4E3B53?style=flat-square" />
       <img src="https://img.shields.io/badge/Python-4E3B53?style=flat-square" />
       <img src="https://img.shields.io/badge/JavaScript-4E3B53?style=flat-square" />
+      <img src="https://img.shields.io/badge/SQL-4E3B53?style=flat-square" />
     </td>
   </tr>
   <tr>
